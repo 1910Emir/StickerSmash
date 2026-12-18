@@ -1,0 +1,4 @@
+appId: com.amir1910.stickersmash
+---
+- launchApp
+- assertVisible: 'Select a photo'

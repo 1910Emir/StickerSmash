@@ -1,0 +1,5 @@
+appId: com.amir1910.stickersmash
+---
+- launchApp
+- tapOn: 'About'
+- assertVisible: 'About (screen|StickerSmash)'
