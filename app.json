@@ -52,6 +52,12 @@
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/37b14f9f-1cdb-4773-9546-6d9fd810f6ce"
     }
   }
 }
